@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - AQUAHAB</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="tarjeta">
+
+        <h1>💧 AQUAHAB</h1>
+
+        <h2>¿Cómo va tu hidratación hoy?</h2>
+
+        <p>Selecciona una opción.</p>
+
+<button class="verde" onclick="guardarRegistro('Cumplido')">
+    🟢 Cumplido
+</button>
+
+<br><br>
+
+<button class="azul" onclick="guardarRegistro('En proceso')">
+    🔵 En proceso
+</button>
+
+<br><br>
+
+<button class="rojo" onclick="guardarRegistro('No cumplido')">
+    🔴 No cumplido
+</button>
+<p id="mensaje"></p>
+<h2>📅 Historial</h2>
+
+<div id="historial">
+    Aún no hay registros.
+</div>
+    </div>
+<script src="script.js"></script>
+</body>
+
+</html>
